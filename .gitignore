@@ -1,0 +1,25 @@
+# Rendered media and audio
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+
+# Intermediate visual QC and build artifacts
+stills.mp4
+combined_master.mp4
+concat.txt
+cues.json
+map_grid.jpg
+board_contact_sheet.jpg
+vintage_contact_sheet.jpg
+final_qc_sheet.jpg
+v_*.jpg
+work/
+output/
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
